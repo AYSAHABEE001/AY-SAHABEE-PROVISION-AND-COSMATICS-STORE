@@ -1,0 +1,1906 @@
+
+/* =====================================
+   AY SAHABEE PROVISION & COSMETICS STORE
+   ===================================== */
+
+/* Global Styling */
+
+:root {
+    --primary: #123c32;
+    --gold: #d4af37;
+    --white: #ffffff;
+    --light: #f7f7f7;
+    --dark: #222222;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--white);
+    color: var(--dark);
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* =====================================
+   NAVIGATION BAR
+   ===================================== */
+
+.header {
+    width: 100%;
+    padding: 18px 6%;
+    background: var(--primary);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* Business Logo */
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--white);
+}
+
+.logo i {
+    font-size: 35px;
+    color: var(--gold);
+}
+
+.logo h2 {
+    font-size: 23px;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    font-size: 11px;
+    color: var(--gold);
+}
+
+/* Navigation Links */
+
+.navbar {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.navbar a {
+    color: var(--white);
+    font-size: 14px;
+    font-weight: 500;
+    position: relative;
+    transition: 0.3s ease;
+}
+
+.navbar a:hover {
+    color: var(--gold);
+}
+
+.navbar a::after {
+    content: "";
+    position: absolute;
+    bottom: -6px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: var(--gold);
+    transition: 0.3s ease;
+}
+
+.navbar a:hover::after {
+    width: 100%;
+}
+
+/* Mobile Menu Button */
+
+.menu-btn {
+    display: none;
+    background: transparent;
+    border: none;
+    color: var(--white);
+    font-size: 25px;
+    cursor: pointer;
+}
+
+/* =====================================
+   HOMEPAGE / HERO SECTION
+   ===================================== */
+
+.hero {
+    min-height: 85vh;
+
+    /* Temporary Online Store Image */
+
+    background-image:
+        linear-gradient(
+            rgba(0, 25, 18, 0.75),
+            rgba(0, 25, 18, 0.60)
+        ),
+        url("https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1920&q=85");
+
+    background-color: var(--primary);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 6%;
+    text-align: center;
+}
+
+/* Hero Content */
+
+.hero-content {
+    max-width: 850px;
+    color: var(--white);
+    animation: fadeInUp 1s ease;
+}
+
+/* Welcome Text */
+
+.welcome-text {
+    color: var(--gold);
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 4px;
+}
+
+/* Main Heading */
+
+.hero h1 {
+    font-size: 65px;
+    line-height: 1.2;
+    margin: 20px 0;
+    font-weight: 800;
+    text-shadow: 0 3px 8px rgba(0, 0, 0, 0.3);
+}
+
+.hero h1 span {
+    display: block;
+    font-size: 38px;
+    color: var(--gold);
+    margin-top: 10px;
+}
+
+/* Hero Description */
+
+.hero p {
+    font-size: 18px;
+    max-width: 650px;
+    margin: 20px auto;
+    color: #eeeeee;
+    line-height: 1.8;
+}
+
+/* =====================================
+   HOMEPAGE BUTTONS
+   ===================================== */
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 14px 28px;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+/* Explore Products Button */
+
+.primary-btn {
+    background: var(--gold);
+    color: var(--primary);
+    border: 2px solid var(--gold);
+}
+
+.primary-btn:hover {
+    background: var(--white);
+    border-color: var(--white);
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Contact Us Button */
+
+.secondary-btn {
+    background: transparent;
+    border: 2px solid var(--white);
+    color: var(--white);
+}
+
+.secondary-btn:hover {
+    background: var(--white);
+    color: var(--primary);
+    transform: translateY(-3px);
+}
+
+/* =====================================
+   TEMPORARY PAGE SECTIONS
+   ===================================== */
+
+.placeholder {
+    padding: 70px 6%;
+    text-align: center;
+}
+
+.placeholder:nth-child(odd) {
+    background: var(--light);
+}
+
+.placeholder h2 {
+    color: var(--primary);
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.placeholder h2::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 4px;
+    background: var(--gold);
+    margin: 12px auto;
+    border-radius: 5px;
+}
+
+/* =====================================
+   HOMEPAGE ANIMATION
+   ===================================== */
+
+@keyframes fadeInUp {
+
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =====================================
+   RESPONSIVE DESIGN - TABLETS
+   ===================================== */
+
+@media (max-width: 1000px) {
+
+    .header {
+        padding: 15px 5%;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .navbar {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: var(--primary);
+        flex-direction: column;
+        align-items: stretch;
+        padding: 20px 6%;
+        gap: 0;
+        box-shadow: 0 5px 10px rgba(0, 0, 0, 0.15);
+    }
+
+    .navbar.active {
+        display: flex;
+    }
+
+    .navbar a {
+        padding: 14px 0;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .navbar a::after {
+        display: none;
+    }
+
+    .hero h1 {
+        font-size: 55px;
+    }
+
+    .hero h1 span {
+        font-size: 32px;
+    }
+}
+
+/* =====================================
+   RESPONSIVE DESIGN - MOBILE PHONES
+   ===================================== */
+
+@media (max-width: 600px) {
+
+    .header {
+        padding: 14px 4%;
+    }
+
+    .logo {
+        gap: 8px;
+    }
+
+    .logo h2 {
+        font-size: 19px;
+    }
+
+    .logo span {
+        font-size: 10px;
+    }
+
+    .logo i {
+        font-size: 28px;
+    }
+
+    .menu-btn {
+        font-size: 23px;
+    }
+
+    .hero {
+        min-height: 80vh;
+        padding: 50px 5%;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero h1 span {
+        font-size: 25px;
+        line-height: 1.4;
+    }
+
+    .hero p {
+        font-size: 15px;
+        line-height: 1.8;
+    }
+
+    .welcome-text {
+        font-size: 11px;
+        letter-spacing: 2px;
+    }
+
+    .hero-buttons {
+        gap: 10px;
+    }
+
+    .btn {
+        padding: 12px 18px;
+        font-size: 14px;
+    }
+
+    .placeholder {
+        padding: 50px 5%;
+    }
+
+    .placeholder h2 {
+        font-size: 27px;
+    }
+}
+
+/* =====================================
+   EXTRA SMALL MOBILE DEVICES
+   ===================================== */
+
+@media (max-width: 360px) {
+
+    .logo h2 {
+        font-size: 16px;
+    }
+
+    .logo span {
+        font-size: 9px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero h1 span {
+        font-size: 22px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .btn {
+        width: 100%;
+    }
+}
+
+/* Accessibility: Reduced Motion */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    .hero-content {
+        animation: none;
+    }
+
+    * {
+        transition: none !important;
+    }
+}
+
+
+/* =====================================
+   MEET OUR STAFF SECTION
+   ===================================== */
+
+.staff-section {
+    padding: 90px 6%;
+    background: var(--white);
+}
+
+/* CEO Container */
+
+.ceo-container {
+    display: flex;
+    justify-content: center;
+    margin: 0 auto 35px;
+    max-width: 1200px;
+}
+
+.ceo-card {
+    width: 100%;
+    max-width: 320px;
+}
+
+/* Staff Container */
+
+.staff-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Staff Profile Card */
+
+.staff-card {
+    background: var(--white);
+    border-radius: 15px;
+    overflow: hidden;
+    text-align: center;
+    border: 1px solid #e5e5e5;
+    border-bottom: 4px solid var(--gold);
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    transition: 0.4s ease;
+}
+
+.staff-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* Staff Image */
+
+.staff-image {
+    width: 100%;
+    height: 270px;
+    overflow: hidden;
+    background: #eaf2ee;
+}
+
+.staff-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.staff-card:hover .staff-image img {
+    transform: scale(1.08);
+}
+
+/* CEO Image */
+
+.ceo-card .staff-image {
+    height: 320px;
+}
+
+/* Staff Information */
+
+.staff-info {
+    padding: 25px 18px;
+}
+
+.staff-info h3 {
+    color: var(--primary);
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    overflow-wrap: anywhere;
+}
+
+/* Staff Rank */
+
+.staff-rank {
+    display: inline-block;
+    background: #eaf2ee;
+    color: var(--primary);
+    font-size: 13px;
+    font-weight: bold;
+    padding: 7px 15px;
+    border-radius: 30px;
+    margin-bottom: 15px;
+}
+
+/* CEO Rank */
+
+.ceo-card .staff-rank {
+    background: var(--primary);
+    color: var(--gold);
+}
+
+/* Staff Description */
+
+.staff-info p {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* =====================================
+   RESPONSIVE DESIGN - TABLETS
+   ===================================== */
+
+@media (max-width: 1000px) {
+
+    .staff-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .staff-image {
+        height: 300px;
+    }
+
+}
+
+/* =====================================
+   RESPONSIVE DESIGN - MOBILE PHONES
+   ===================================== */
+
+@media (max-width: 600px) {
+
+    .staff-section {
+        padding: 60px 5%;
+    }
+
+    .staff-container {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .staff-card {
+        max-width: 350px;
+        width: 100%;
+        margin: auto;
+    }
+
+    .staff-image {
+        height: 300px;
+    }
+
+    .ceo-card .staff-image {
+        height: 320px;
+    }
+
+    .staff-info h3 {
+        font-size: 19px;
+    }
+
+    .staff-info p {
+        font-size: 14px;
+    }
+
+}
+
+/* =====================================
+   OUR PRODUCTS SECTION
+   ===================================== */
+
+.products-section {
+    padding: 90px 6%;
+    background: #f5f7f6;
+}
+
+
+/* Product Filter Buttons */
+
+.product-filters {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 40px;
+}
+
+.filter-btn {
+    background: var(--white);
+    color: var(--primary);
+    border: 1px solid #dddddd;
+    padding: 12px 25px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background: var(--primary);
+    color: var(--white);
+    border-color: var(--primary);
+}
+
+
+/* Products Container */
+
+.products-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+
+/* Product Card */
+
+.product-card {
+    background: var(--white);
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #e5e5e5;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.06);
+    transition: 0.4s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.12);
+    border-color: var(--gold);
+}
+
+
+/* Hide Filtered Products */
+
+.product-card.hide {
+    display: none;
+}
+
+
+/* Product Image */
+
+.product-image {
+    width: 100%;
+    height: 230px;
+    overflow: hidden;
+    background: #eaf2ee;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.product-card:hover .product-image img {
+    transform: scale(1.1);
+}
+
+
+/* Product Information */
+
+.product-info {
+    padding: 22px 18px;
+}
+
+.product-category {
+    display: inline-block;
+    color: #92721b;
+    background: #faf4df;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+.product-info h3 {
+    color: var(--primary);
+    font-size: 20px;
+    line-height: 1.4;
+    margin-bottom: 10px;
+}
+
+.product-info p {
+    color: #666666;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* =====================================
+   PRODUCT ENQUIRY SECTION
+   ===================================== */
+
+.product-enquiry {
+    background: var(--primary);
+    color: var(--white);
+    text-align: center;
+    max-width: 1200px;
+    margin: 60px auto 0;
+    padding: 40px 25px;
+    border-radius: 12px;
+    border-bottom: 5px solid var(--gold);
+}
+
+.product-enquiry h3 {
+    font-size: 28px;
+    color: var(--gold);
+    margin-bottom: 12px;
+}
+
+.product-enquiry p {
+    color: #eeeeee;
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+.enquiry-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background: var(--gold);
+    color: var(--primary);
+    padding: 13px 25px;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.enquiry-btn:hover {
+    background: var(--white);
+    transform: translateY(-3px);
+}
+
+
+/* =====================================
+   RESPONSIVE DESIGN - TABLETS
+   ===================================== */
+
+@media (max-width: 1000px) {
+
+    .products-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .product-image {
+        height: 210px;
+    }
+
+}
+
+@media (max-width: 800px) {
+
+    .products-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* =====================================
+   RESPONSIVE DESIGN - MOBILE PHONES
+   ===================================== */
+
+@media (max-width: 600px) {
+
+    .products-section {
+        padding: 60px 5%;
+    }
+
+    .products-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+    }
+
+    .product-image {
+        height: 160px;
+    }
+
+    .product-info {
+        padding: 15px 12px;
+    }
+
+    .product-info h3 {
+        font-size: 16px;
+    }
+
+    .product-info p {
+        font-size: 12px;
+    }
+
+    .product-category {
+        font-size: 10px;
+    }
+
+    .filter-btn {
+        padding: 10px 16px;
+        font-size: 12px;
+    }
+
+    .product-enquiry {
+        padding: 30px 15px;
+        margin-top: 40px;
+    }
+
+    .product-enquiry h3 {
+        font-size: 22px;
+    }
+
+    .product-enquiry p {
+        font-size: 14px;
+    }
+
+}
+
+@media (max-width: 360px) {
+
+    .products-container {
+        grid-template-columns: 1fr;
+    }
+
+    .product-image {
+        height: 230px;
+    }
+
+}
+
+
+/* =====================================
+   CONTACT US SECTION
+   ===================================== */
+
+.contact-section {
+    padding: 90px 6%;
+    background: var(--white);
+}
+
+.contact-container {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 35px;
+    max-width: 1200px;
+    margin: auto;
+    align-items: stretch;
+}
+
+
+/* =====================================
+   CONTACT INFORMATION
+   ===================================== */
+
+.contact-information {
+    background: var(--primary);
+    color: var(--white);
+    padding: 35px;
+    border-radius: 12px;
+    border-bottom: 5px solid var(--gold);
+}
+
+.contact-information h3 {
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+.contact-description {
+    color: #dddddd;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+
+/* Contact Items */
+
+.contact-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.contact-icon {
+    width: 50px;
+    height: 50px;
+    min-width: 50px;
+    background: rgba(255, 255, 255, 0.1);
+    color: var(--gold);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+}
+
+.contact-icon i {
+    font-size: 22px;
+}
+
+.contact-item h4 {
+    color: var(--gold);
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.contact-item p {
+    color: #eeeeee;
+    font-size: 14px;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+}
+
+.contact-item a {
+    color: #eeeeee;
+}
+
+.contact-item a:hover {
+    color: var(--gold);
+}
+
+
+/* =====================================
+   WHATSAPP BUTTON
+   ===================================== */
+
+.whatsapp-btn {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    background: #25d366;
+    color: #123c32;
+    padding: 14px 20px;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 25px;
+    transition: 0.3s ease;
+}
+
+.whatsapp-btn i {
+    font-size: 23px;
+}
+
+.whatsapp-btn:hover {
+    background: #ffffff;
+    color: var(--primary);
+    transform: translateY(-3px);
+}
+
+
+/* Google Maps Button */
+
+.location-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    border: 1px solid var(--gold);
+    color: var(--gold);
+    padding: 13px 20px;
+    border-radius: 6px;
+    margin-top: 15px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.location-btn:hover {
+    background: var(--gold);
+    color: var(--primary);
+}
+
+
+/* =====================================
+   CONTACT FORM
+   ===================================== */
+
+.contact-form-container {
+    background: var(--white);
+    border: 1px solid #e5e5e5;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.06);
+}
+
+.contact-form-container h3 {
+    color: var(--primary);
+    font-size: 27px;
+    margin-bottom: 10px;
+}
+
+.contact-form-container > p {
+    color: #666666;
+    font-size: 15px;
+    margin-bottom: 25px;
+}
+
+
+/* Form Groups */
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    color: var(--primary);
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 13px 15px;
+    border: 1px solid #dddddd;
+    border-radius: 6px;
+    background: #fafafa;
+    font-family: inherit;
+    font-size: 14px;
+    color: var(--dark);
+    outline: none;
+    transition: 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: var(--primary);
+    background: var(--white);
+    box-shadow: 0 0 0 3px rgba(18, 60, 50, 0.1);
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+
+/* Send Message Button */
+
+.send-message-btn {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    padding: 15px;
+    background: var(--primary);
+    color: var(--white);
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.send-message-btn:hover {
+    background: var(--gold);
+    color: var(--primary);
+}
+
+
+/* =====================================
+   FLOATING WHATSAPP BUTTON
+   ===================================== */
+
+.floating-whatsapp {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 60px;
+    height: 60px;
+    background: #25d366;
+    color: var(--white);
+    border: none;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 33px;
+    cursor: pointer;
+    z-index: 999;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+    transition: 0.3s ease;
+    animation: whatsappPulse 2s infinite;
+}
+
+.floating-whatsapp:hover {
+    background: #128c7e;
+    transform: scale(1.1);
+}
+
+@keyframes whatsappPulse {
+
+    0% {
+        box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.5);
+    }
+
+    70% {
+        box-shadow: 0 0 0 15px rgba(37, 211, 102, 0);
+    }
+
+    100% {
+        box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+    }
+
+}
+
+
+/* =====================================
+   RESPONSIVE DESIGN - TABLETS
+   ===================================== */
+
+@media (max-width: 900px) {
+
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+/* =====================================
+   RESPONSIVE DESIGN - MOBILE PHONES
+   ===================================== */
+
+@media (max-width: 600px) {
+
+    .contact-section {
+        padding: 60px 5%;
+    }
+
+    .contact-container {
+        gap: 25px;
+    }
+
+    .contact-information,
+    .contact-form-container {
+        padding: 25px 20px;
+    }
+
+    .contact-information h3,
+    .contact-form-container h3 {
+        font-size: 23px;
+    }
+
+    .contact-item {
+        gap: 12px;
+    }
+
+    .contact-icon {
+        width: 42px;
+        height: 42px;
+        min-width: 42px;
+    }
+
+    .contact-icon i {
+        font-size: 18px;
+    }
+
+    .floating-whatsapp {
+        width: 52px;
+        height: 52px;
+        bottom: 18px;
+        right: 18px;
+        font-size: 28px;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+        font-size: 16px;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .floating-whatsapp {
+        animation: none;
+    }
+
+}
+
+
+/* =====================================
+   FOOTER SECTION
+   ===================================== */
+
+.footer {
+    background: var(--primary);
+    color: var(--white);
+    padding: 65px 6% 0;
+    border-top: 5px solid var(--gold);
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr 1.2fr;
+    gap: 35px;
+    max-width: 1200px;
+    margin: auto;
+    padding-bottom: 40px;
+}
+
+.footer-column {
+    min-width: 0;
+}
+
+
+/* =====================================
+   FOOTER LOGO
+   ===================================== */
+
+.footer-logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--white);
+    margin-bottom: 20px;
+}
+
+.footer-logo i {
+    font-size: 38px;
+    color: var(--gold);
+}
+
+.footer-logo h2 {
+    font-size: 23px;
+    letter-spacing: 1px;
+}
+
+.footer-logo span {
+    font-size: 11px;
+    color: var(--gold);
+}
+
+.footer-description {
+    color: #dddddd;
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 25px;
+}
+
+
+/* =====================================
+   SOCIAL MEDIA ICONS
+   ===================================== */
+
+.social-links {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.social-links a,
+.social-links button {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.1);
+    color: var(--gold);
+    border: none;
+    border-radius: 50%;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.social-links a:hover,
+.social-links button:hover {
+    background: var(--gold);
+    color: var(--primary);
+    transform: translateY(-4px);
+}
+
+
+/* =====================================
+   FOOTER HEADINGS
+   ===================================== */
+
+.footer-column h3 {
+    color: var(--gold);
+    font-size: 20px;
+    margin-bottom: 25px;
+    position: relative;
+}
+
+.footer-column h3::after {
+    content: "";
+    display: block;
+    width: 40px;
+    height: 3px;
+    background: var(--gold);
+    margin-top: 10px;
+    border-radius: 5px;
+}
+
+
+/* =====================================
+   FOOTER NAVIGATION LINKS
+   ===================================== */
+
+.footer-links {
+    list-style: none;
+}
+
+.footer-links li {
+    margin-bottom: 14px;
+}
+
+.footer-links a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #dddddd;
+    font-size: 14px;
+    transition: 0.3s ease;
+}
+
+.footer-links a i {
+    color: var(--gold);
+    font-size: 12px;
+}
+
+.footer-links a:hover {
+    color: var(--gold);
+    transform: translateX(5px);
+}
+
+
+/* =====================================
+   FOOTER CONTACT INFORMATION
+   ===================================== */
+
+.footer-contact-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.footer-contact-item i {
+    color: var(--gold);
+    font-size: 16px;
+    margin-top: 5px;
+    min-width: 18px;
+}
+
+.footer-contact-item p {
+    color: #dddddd;
+    font-size: 14px;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+}
+
+
+/* =====================================
+   COPYRIGHT SECTION
+   ===================================== */
+
+.footer-bottom {
+    max-width: 1200px;
+    margin: auto;
+    padding: 25px 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+    text-align: center;
+}
+
+.footer-bottom p {
+    color: #dddddd;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.developer-credit {
+    margin-top: 8px;
+}
+
+.developer-credit span {
+    color: var(--gold);
+    font-weight: bold;
+}
+
+
+/* =====================================
+   BACK TO TOP BUTTON
+   ===================================== */
+
+.back-to-top {
+    position: fixed;
+    bottom: 100px;
+    right: 30px;
+    width: 48px;
+    height: 48px;
+    background: var(--gold);
+    color: var(--primary);
+    border: none;
+    border-radius: 8px;
+    font-size: 20px;
+    cursor: pointer;
+    z-index: 998;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(15px);
+
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    transition: 0.3s ease;
+}
+
+.back-to-top.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.back-to-top:hover {
+    background: var(--primary);
+    color: var(--gold);
+}
+
+
+/* =====================================
+   RESPONSIVE DESIGN - TABLETS
+   ===================================== */
+
+@media (max-width: 1000px) {
+
+    .footer-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 35px;
+    }
+
+}
+
+
+/* =====================================
+   RESPONSIVE DESIGN - MOBILE PHONES
+   ===================================== */
+
+@media (max-width: 600px) {
+
+    .footer {
+        padding: 50px 5% 0;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .footer-column h3 {
+        font-size: 19px;
+        margin-bottom: 20px;
+    }
+
+    .footer-logo h2 {
+        font-size: 22px;
+    }
+
+    .footer-description {
+        font-size: 14px;
+    }
+
+    .footer-bottom {
+        padding: 20px 0;
+    }
+
+    .footer-bottom p {
+        font-size: 12px;
+    }
+
+    .back-to-top {
+        right: 22px;
+        bottom: 85px;
+        width: 43px;
+        height: 43px;
+        font-size: 18px;
+    }
+
+}
+
+
+/* =====================================
+   GLOBAL SECTION HEADINGS
+   ===================================== */
+
+.section-heading {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 45px;
+}
+
+.section-heading > span {
+    color: #92721b;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.section-heading h2 {
+    color: var(--primary);
+    font-size: 38px;
+    margin: 10px 0;
+}
+
+.heading-line {
+    width: 65px;
+    height: 4px;
+    background: var(--gold);
+    border-radius: 5px;
+    margin: 15px auto;
+}
+
+.section-heading p {
+    color: #666666;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+
+/* =====================================
+   ABOUT US SECTION
+   ===================================== */
+
+.about-section {
+    padding: 90px 6%;
+    background: var(--white);
+}
+
+.about-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 45px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.about-image {
+    overflow: hidden;
+    border-radius: 12px;
+    border-bottom: 5px solid var(--gold);
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.about-image img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    display: block;
+}
+
+.about-content h3 {
+    color: var(--primary);
+    font-size: 28px;
+    line-height: 1.4;
+    margin-bottom: 20px;
+}
+
+.about-content p {
+    color: #666666;
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 15px;
+}
+
+.about-features {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.about-features div {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--primary);
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.about-features i {
+    color: var(--gold);
+    font-size: 18px;
+}
+
+.about-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    background: var(--primary);
+    color: var(--white);
+    padding: 13px 25px;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.about-btn:hover {
+    background: var(--gold);
+    color: var(--primary);
+}
+
+
+/* =====================================
+   MISSION, VISION AND CORE VALUES
+   ===================================== */
+
+.mission-container {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    max-width: 1200px;
+    margin: 60px auto 0;
+}
+
+.mission-card {
+    background: #f5f7f6;
+    padding: 35px 25px;
+    text-align: center;
+    border-radius: 12px;
+    border-bottom: 4px solid var(--gold);
+    transition: 0.3s ease;
+}
+
+.mission-card > i {
+    color: var(--gold);
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.mission-card h3 {
+    color: var(--primary);
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.mission-card p {
+    color: #666666;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.mission-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+
+/* =====================================
+   OUR SERVICES SECTION
+   ===================================== */
+
+.services-section {
+    padding: 90px 6%;
+    background: #f5f7f6;
+}
+
+.services-container {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.service-card {
+    background: var(--white);
+    padding: 35px 25px;
+    text-align: center;
+    border-radius: 12px;
+    border: 1px solid #e5e5e5;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    transition: 0.3s ease;
+}
+
+.service-icon {
+    width: 75px;
+    height: 75px;
+    margin: 0 auto 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #eaf2ee;
+    color: var(--primary);
+    border-radius: 50%;
+    transition: 0.3s ease;
+}
+
+.service-icon i {
+    font-size: 30px;
+}
+
+.service-card h3 {
+    color: var(--primary);
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    color: #666666;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.service-card:hover {
+    transform: translateY(-7px);
+    border-color: var(--gold);
+}
+
+.service-card:hover .service-icon {
+    background: var(--primary);
+    color: var(--gold);
+}
+
+
+/* =====================================
+   KEYBOARD ACCESSIBILITY
+   ===================================== */
+
+button:focus-visible,
+a:focus-visible {
+    outline: 3px solid var(--gold);
+    outline-offset: 4px;
+}
+
+
+/* =====================================
+   RESPONSIVE DESIGN - TABLETS
+   ===================================== */
+
+@media (max-width: 900px) {
+
+    .about-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .services-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .mission-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+
+/* =====================================
+   RESPONSIVE DESIGN - MOBILE PHONES
+   ===================================== */
+
+@media (max-width: 600px) {
+
+    .about-section,
+    .services-section {
+        padding: 60px 5%;
+    }
+
+    .section-heading {
+        margin-bottom: 30px;
+    }
+
+    .section-heading h2 {
+        font-size: 28px;
+    }
+
+    .section-heading > span {
+        font-size: 11px;
+    }
+
+    .section-heading p {
+        font-size: 14px;
+    }
+
+    .about-image img {
+        height: 280px;
+    }
+
+    .about-content h3 {
+        font-size: 23px;
+    }
+
+    .about-features {
+        grid-template-columns: 1fr;
+    }
+
+    .mission-container,
+    .services-container {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .mission-container {
+        margin-top: 35px;
+    }
+
+    .mission-card,
+    .service-card {
+        padding: 28px 20px;
+    }
+
+}
+
