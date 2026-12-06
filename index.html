@@ -9,27 +9,54 @@
     <meta name="viewport"
         content="width=device-width, initial-scale=1.0">
 
-    <meta name="description"
-        content="AY SAHABEE Provision & Cosmetics Store - Quality provisions, cosmetics and everyday essentials.">
-
     <title>AY SAHABEE | Provision & Cosmetics Store</title>
 
-    <!-- Custom CSS -->
+    <!-- SEARCH ENGINE OPTIMIZATION -->
 
-    <link rel="stylesheet" href="style.css">
+    <meta name="description"
+        content="AY SAHABEE Provision & Cosmetics Store in Doma,
+        Nasarawa State, Nigeria. Quality provisions, cosmetics,
+        perfumes and household essentials at affordable prices.">
 
-    <!-- Font Awesome Icons -->
+    <meta name="author" content="AY SAHABEE">
+
+    <meta name="robots" content="index, follow">
+
+    <meta name="theme-color" content="#123c32">
+
+    <!-- SOCIAL MEDIA SEO -->
+
+    <meta property="og:title"
+        content="AY SAHABEE Provision & Cosmetics Store">
+
+    <meta property="og:description"
+        content="Your trusted destination for quality provisions,
+        cosmetics and household essentials.">
+
+    <meta property="og:type" content="website">
+
+    <!-- FAVICON -->
+
+    <link rel="icon"
+        type="image/svg+xml"
+        href="images/favicon.svg">
+
+    <!-- FONT AWESOME -->
 
     <link rel="stylesheet"
         href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- CUSTOM CSS -->
+
+    <link rel="stylesheet" href="style.css">
 
 </head>
 
 <body>
 
-    <!-- =====================================
+    <!-- ==========================================
          NAVIGATION BAR
-         ===================================== -->
+         ========================================== -->
 
     <header class="header">
 
@@ -53,19 +80,24 @@
 
             <a href="#about">About Us</a>
 
-            <a href="#services">Our Services</a>
+            <a href="#services">Services</a>
 
-            <a href="#staff">Our Staff</a>
+            <a href="#staff">Staff</a>
 
-            <a href="#products">Our Products</a>
+            <a href="#products">Products</a>
+
+            <a href="#gallery">Gallery</a>
+
+            <a href="#offers">Offers</a>
+
+            <a href="#faq">FAQ</a>
 
             <a href="#contact">Contact Us</a>
 
         </nav>
 
-        <!-- Mobile Menu Button -->
-
-        <button class="menu-btn"
+        <button type="button"
+            class="menu-btn"
             id="menu-btn"
             aria-label="Toggle navigation"
             aria-controls="navbar"
@@ -80,11 +112,33 @@
 
     <main>
 
-        <!-- =====================================
-             HOMEPAGE SECTION
-             ===================================== -->
+        <!-- ==========================================
+             PHASE 7: HOMEPAGE IMAGE SLIDER
+             ========================================== -->
 
         <section class="hero" id="home">
+
+            <div class="hero-slider" aria-hidden="true">
+
+                <div class="hero-slide active"
+                    style="background-image: url('images/shop.jpeg');">
+                </div>
+
+                <div class="hero-slide"
+                    style="background-image: url('images/bread.jpeg');">
+                </div>
+
+                <div class="hero-slide"
+                    style="background-image: url('images/lotion.jpeg');">
+                </div>
+
+                <div class="hero-slide"
+                    style="background-image: url('images/pef.jpeg');">
+                </div>
+
+            </div>
+
+            <div class="hero-overlay"></div>
 
             <div class="hero-content">
 
@@ -98,18 +152,15 @@
 
                     AY SAHABEE
 
-                    <span>
-                        Provision & Cosmetics Store
-                    </span>
+                    <span>Provision & Cosmetics Store</span>
 
                 </h1>
 
                 <p>
 
-                    Your trusted destination for quality
-                    provisions, cosmetics, personal care
-                    products and everyday essentials
-                    at affordable prices.
+                    Your trusted destination for quality provisions,
+                    cosmetics, personal care products and everyday
+                    essentials at affordable prices.
 
                 </p>
 
@@ -135,12 +186,84 @@
 
             </div>
 
+
+            <!-- PREVIOUS SLIDE -->
+
+            <button type="button"
+                class="slider-arrow slider-prev"
+                id="slider-prev"
+                aria-label="Previous slide">
+
+                <i class="fa-solid fa-chevron-left"></i>
+
+            </button>
+
+
+            <!-- NEXT SLIDE -->
+
+            <button type="button"
+                class="slider-arrow slider-next"
+                id="slider-next"
+                aria-label="Next slide">
+
+                <i class="fa-solid fa-chevron-right"></i>
+
+            </button>
+
+
+            <!-- SLIDER CONTROLS -->
+
+            <div class="slider-controls">
+
+                <div class="slider-dots">
+
+                    <button type="button"
+                        class="slider-dot active"
+                        data-slide="0"
+                        aria-label="Slide 1"
+                        aria-pressed="true">
+                    </button>
+
+                    <button type="button"
+                        class="slider-dot"
+                        data-slide="1"
+                        aria-label="Slide 2"
+                        aria-pressed="false">
+                    </button>
+
+                    <button type="button"
+                        class="slider-dot"
+                        data-slide="2"
+                        aria-label="Slide 3"
+                        aria-pressed="false">
+                    </button>
+
+                    <button type="button"
+                        class="slider-dot"
+                        data-slide="3"
+                        aria-label="Slide 4"
+                        aria-pressed="false">
+                    </button>
+
+                </div>
+
+                <button type="button"
+                    class="slider-toggle"
+                    id="slider-toggle"
+                    aria-label="Pause slideshow">
+
+                    <i class="fa-solid fa-pause"></i>
+
+                </button>
+
+            </div>
+
         </section>
 
 
-        <!-- =====================================
+        <!-- ==========================================
              ABOUT US SECTION
-             ===================================== -->
+             ========================================== -->
 
         <section class="about-section" id="about">
 
@@ -156,18 +279,13 @@
 
             <div class="about-container">
 
-                <!-- Store Image -->
-
                 <div class="about-image">
 
-                    <img
-                        src="https://images.unsplash.com/photo-1604719312566-8912e9227c6a?auto=format&fit=crop&w=1000&q=80"
-                        alt="Sample provision and cosmetics store"
+                    <img src="images/shop.jpeg"
+                        alt="AY SAHABEE Store"
                         loading="lazy">
 
                 </div>
-
-                <!-- About Information -->
 
                 <div class="about-content">
 
@@ -180,26 +298,23 @@
 
                     <p>
 
-                        AY SAHABEE Provision & Cosmetics
-                        Store is a retail business dedicated
-                        to providing quality provisions,
-                        cosmetics, personal care products
-                        and everyday household essentials.
+                        AY SAHABEE Provision & Cosmetics Store
+                        is a retail and wholesale business dedicated
+                        to providing quality provisions, cosmetics,
+                        personal care products and everyday
+                        household essentials.
 
                     </p>
 
                     <p>
 
-                        We are committed to offering affordable
-                        prices, reliable products and excellent
-                        customer service. Our priority is to
-                        satisfy our customers and build lasting
-                        relationships through honesty, quality
-                        and professionalism.
+                        We are committed to offering affordable prices,
+                        reliable products and excellent customer service.
+                        Our priority is to satisfy our customers and
+                        build lasting relationships through honesty,
+                        quality and professionalism.
 
                     </p>
-
-                    <!-- About Features -->
 
                     <div class="about-features">
 
@@ -250,13 +365,9 @@
             </div>
 
 
-            <!-- =====================================
-                 MISSION, VISION AND CORE VALUES
-                 ===================================== -->
+            <!-- MISSION, VISION AND CORE VALUES -->
 
             <div class="mission-container">
-
-                <!-- Our Mission -->
 
                 <div class="mission-card">
 
@@ -266,16 +377,13 @@
 
                     <p>
 
-                        To provide quality and affordable
-                        products while delivering excellent
-                        customer service and meeting the
-                        everyday needs of our customers.
+                        To provide quality and affordable products
+                        while delivering excellent customer service
+                        and meeting the everyday needs of our customers.
 
                     </p>
 
                 </div>
-
-                <!-- Our Vision -->
 
                 <div class="mission-card">
 
@@ -285,16 +393,13 @@
 
                     <p>
 
-                        To become a trusted and recognised
-                        provision and cosmetics store known
-                        for quality, affordability and
-                        customer satisfaction.
+                        To become a trusted and recognised provision
+                        and cosmetics store known for quality,
+                        affordability and customer satisfaction.
 
                     </p>
 
                 </div>
-
-                <!-- Our Core Values -->
 
                 <div class="mission-card">
 
@@ -317,9 +422,79 @@
         </section>
 
 
-        <!-- =====================================
+        <!-- ==========================================
+             PHASE 8: BUSINESS STATISTICS
+             ========================================== -->
+
+        <section class="statistics-section" id="statistics">
+
+            <div class="section-heading">
+
+                <span>OUR BUSINESS IN NUMBERS</span>
+
+                <h2>Our Business Statistics</h2>
+
+                <div class="heading-line"></div>
+
+                <p>
+
+                    Committed to quality, reliability
+                    and excellent customer service.
+
+                </p>
+
+            </div>
+
+            <div class="statistics-container">
+
+                <div class="stat-card">
+
+                    <i class="fa-solid fa-users"></i>
+
+                    <h3 class="counter" data-target="6">6</h3>
+
+                    <p>Staff Members</p>
+
+                </div>
+
+                <div class="stat-card">
+
+                    <i class="fa-solid fa-boxes-stacked"></i>
+
+                    <h3 class="counter" data-target="6">6</h3>
+
+                    <p>Product Groups</p>
+
+                </div>
+
+                <div class="stat-card">
+
+                    <i class="fa-solid fa-calendar-days"></i>
+
+                    <h3 class="counter" data-target="7">7</h3>
+
+                    <p>Days Open Weekly</p>
+
+                </div>
+
+                <div class="stat-card">
+
+                    <i class="fa-solid fa-clock"></i>
+
+                    <h3 class="counter" data-target="15">15</h3>
+
+                    <p>Daily Opening Hours</p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==========================================
              OUR SERVICES SECTION
-             ===================================== -->
+             ========================================== -->
 
         <section class="services-section" id="services">
 
@@ -343,7 +518,7 @@
 
             <div class="services-container">
 
-                <!-- Service 1: Provisions -->
+                <!-- PROVISION SALES -->
 
                 <div class="service-card">
 
@@ -357,17 +532,16 @@
 
                     <p>
 
-                        We offer a variety of provisions,
-                        including milk, beverages, sugar,
-                        noodles, biscuits and other
-                        food products.
+                        We offer a variety of provisions including
+                        milk, beverages, sugar, noodles, biscuits
+                        and other food products.
 
                     </p>
 
                 </div>
 
 
-                <!-- Service 2: Cosmetics -->
+                <!-- COSMETICS SALES -->
 
                 <div class="service-card">
 
@@ -381,16 +555,15 @@
 
                     <p>
 
-                        Quality cosmetics, body creams,
-                        lotions, skincare products and
-                        beauty essentials.
+                        Quality cosmetics, body creams, lotions,
+                        skincare products and beauty essentials.
 
                     </p>
 
                 </div>
 
 
-                <!-- Service 3: Perfumes -->
+                <!-- PERFUMES -->
 
                 <div class="service-card">
 
@@ -405,15 +578,14 @@
                     <p>
 
                         A selection of perfumes, body sprays,
-                        deodorants and fragrances for
-                        everyday use.
+                        deodorants and fragrances for everyday use.
 
                     </p>
 
                 </div>
 
 
-                <!-- Service 4: Retail and Wholesale -->
+                <!-- RETAIL AND WHOLESALE -->
 
                 <div class="service-card">
 
@@ -427,16 +599,15 @@
 
                     <p>
 
-                        Affordable products for individual
-                        customers and bulk purchases for
-                        businesses and retailers.
+                        Affordable products for individual customers
+                        and bulk purchases for businesses and retailers.
 
                     </p>
 
                 </div>
 
 
-                <!-- Service 5: Household Essentials -->
+                <!-- HOUSEHOLD ESSENTIALS -->
 
                 <div class="service-card">
 
@@ -450,16 +621,15 @@
 
                     <p>
 
-                        Everyday household products,
-                        detergents, soaps and other
-                        personal hygiene essentials.
+                        Everyday household products, detergents,
+                        soaps and personal hygiene essentials.
 
                     </p>
 
                 </div>
 
 
-                <!-- Service 6: Customer Support -->
+                <!-- CUSTOMER SUPPORT -->
 
                 <div class="service-card">
 
@@ -473,10 +643,9 @@
 
                     <p>
 
-                        Friendly and reliable customer
-                        assistance to help you find suitable
-                        products and enjoy a pleasant
-                        shopping experience.
+                        Friendly and reliable customer assistance
+                        to help you find suitable products and
+                        enjoy a pleasant shopping experience.
 
                     </p>
 
@@ -487,1119 +656,2074 @@
         </section>
 
 
-        <!-- =====================================
-             OUR STAFF SECTION
-             TO BE DEVELOPED IN PHASE 3
-             ===================================== -->
+        <!-- ==========================================
+             MEET OUR STAFF SECTION
+             ========================================== -->
 
-   
-<!-- =====================================
-     MEET OUR STAFF SECTION
-     ===================================== -->
+        <section class="staff-section" id="staff">
 
-<section class="staff-section" id="staff">
+            <div class="section-heading">
 
-    <div class="section-heading">
+                <span>THE PEOPLE BEHIND OUR SUCCESS</span>
 
-        <span>THE PEOPLE BEHIND OUR SUCCESS</span>
+                <h2>Meet Our Staff</h2>
 
-        <h2>Meet Our Staff</h2>
-
-        <div class="heading-line"></div>
-
-        <p>
-            Meet our dedicated and hardworking team
-            committed to providing quality products,
-            excellent service and customer satisfaction.
-        </p>
-
-    </div>
-
-    <!-- CEO / Founder -->
-
-    <div class="ceo-container">
-
-        <div class="staff-card ceo-card">
-
-            <div class="staff-image">
-
-                <img
-            
-                 src="images/safrid.jpg"
-                    alt="CEO of AY SAHABEE Store">
-
-            </div>
-
-            <div class="staff-info">
-
-                <h3>SAHABI RIDWAN ADAM</h3>
-
-                <span class="staff-rank">
-                    CEO / Founder
-                </span>
+                <div class="heading-line"></div>
 
                 <p>
-                    Responsible for business leadership,
-                    strategic planning and overall
-                    management of the store.
+
+                    Meet our dedicated and hardworking team
+                    committed to providing quality products,
+                    excellent service and customer satisfaction.
+
                 </p>
 
             </div>
 
-        </div>
 
-    </div>
+            <!-- CEO / FOUNDER -->
 
+            <div class="ceo-container">
 
-    <!-- Other Staff Members -->
+                <div class="staff-card ceo-card">
 
-    <div class="staff-container">
+                    <div class="staff-image">
 
-        <!-- Staff 1: Store Manager -->
+                        <img src="images/safrid.jpg"
+                            alt="Sahabi Ridwan Adam"
+                            loading="lazy">
 
-        <div class="staff-card">
+                    </div>
 
-            <div class="staff-image">
+                    <div class="staff-info">
 
-                 <img
-            
-                 src="images/AY.jpeg"
-                    alt="CEO of AY SAHABEE Store">
+                        <h3>SAHABI RIDWAN ADAM</h3>
 
-            </div>
+                        <span class="staff-rank">
 
-            <div class="staff-info">
+                            CEO / Founder
 
-                <h3>SAHABI AYUBA ADAM</h3>
+                        </span>
 
-                <span class="staff-rank">
-                    Store Manager
-                </span>
+                        <p>
 
-                <p>
-                    Responsible for managing daily store
-                    operations and ensuring efficient
-                    business activities.
-                </p>
+                            Responsible for business leadership,
+                            strategic planning, major business decisions
+                            and overall management of the store.
 
-            </div>
+                        </p>
 
-        </div>
+                    </div>
 
-
-        <!-- Staff 2: Supervisor -->
-
-        <div class="staff-card">
-
-            <div class="staff-image">
-
-                <img
-            
-                 src="images/A.jpeg"
-                    alt="CEO of AY SAHABEE Store">
+                </div>
 
             </div>
 
-            <div class="staff-info">
 
-                <h3>SAHABI MANSUR ADAM</h3>
+            <!-- OTHER STAFF MEMBERS -->
 
-                <span class="staff-rank">
-                    Store Supervisor
-                </span>
+            <div class="staff-container">
 
-                <p>
-                    Responsible for supervising staff,
-                    monitoring inventory and maintaining
-                    store standards.
-                </p>
+                <!-- GENERAL MANAGER -->
+
+                <div class="staff-card">
+
+                    <div class="staff-image">
+
+                        <img src="images/AY.jpeg"
+                            alt="Sahabi Ayuba Adam"
+                            loading="lazy">
+
+                    </div>
+
+                    <div class="staff-info">
+
+                        <h3>SAHABI AYUBA ADAM</h3>
+
+                        <span class="staff-rank">
+
+                            General Manager (GM)
+
+                        </span>
+
+                        <p>
+
+                            Responsible for overseeing daily business
+                            operations, supervising staff, managing
+                            resources and ensuring efficient service
+                            delivery and customer satisfaction.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CASHIER -->
+
+                <div class="staff-card">
+
+                    <div class="staff-image">
+
+                        <img src="images/uwais.png"
+                            alt="Sahabi M. Uwais Adam"
+                            loading="lazy">
+
+                    </div>
+
+                    <div class="staff-info">
+
+                        <h3>SAHABI M. UWAIS ADAM</h3>
+
+                        <span class="staff-rank">
+
+                            Cashier
+
+                        </span>
+
+                        <p>
+
+                            Responsible for handling customer payments,
+                            processing transactions, issuing receipts
+                            and maintaining accurate daily sales records.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- STOREKEEPER -->
+
+                <div class="staff-card">
+
+                    <div class="staff-image">
+
+                        <img src="images/abdulrahman.png"
+                            alt="Sahabi Abdulrahman Adam"
+                            loading="lazy">
+
+                    </div>
+
+                    <div class="staff-info">
+
+                        <h3>SAHABI ABDULRAHMAN ADAM</h3>
+
+                        <span class="staff-rank">
+
+                            Storekeeper
+
+                        </span>
+
+                        <p>
+
+                            Responsible for receiving, organizing and
+                            maintaining stock, monitoring inventory levels,
+                            keeping accurate stock records and ensuring
+                            the proper storage and safety of products.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- SALES REPRESENTATIVE -->
+
+                <div class="staff-card">
+
+                    <div class="staff-image">
+
+                        <img src="images/murtala.png"
+                            alt="Sahabi Murtala Adam"
+                            loading="lazy">
+
+                    </div>
+
+                    <div class="staff-info">
+
+                        <h3>SAHABI MURTALA ADAM</h3>
+
+                        <span class="staff-rank">
+
+                            Sales Representative
+
+                        </span>
+
+                        <p>
+
+                            Responsible for assisting customers,
+                            promoting products, supporting sales
+                            activities and providing excellent
+                            customer service.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- SALES REPRESENTATIVE -->
+
+                <div class="staff-card">
+
+                    <div class="staff-image">
+
+                        <img src="images/dauda.png"
+                            alt="Sahabi Dauda Adam"
+                            loading="lazy">
+
+                    </div>
+
+                    <div class="staff-info">
+
+                        <h3>SAHABI DAUDA ADAM</h3>
+
+                        <span class="staff-rank">
+
+                            Sales Representative
+
+                        </span>
+
+                        <p>
+
+                            Responsible for assisting customers,
+                            promoting products, supporting sales
+                            activities and providing excellent
+                            customer service.
+
+                        </p>
+
+                    </div>
+
+                </div>
 
             </div>
 
-        </div>
+        </section>
 
 
-        <!-- Staff 3: Cashier -->
-
-        <div class="staff-card">
-
-            <div class="staff-image">
-
-                <img
-                    >
-
-            </div>
-
-            <div class="staff-info">
-
-                <h3>SAHABI M.UWAIS ADAM</h3>
-
-                <span class="staff-rank">
-                    Cashier
-                </span>
-
-                <p>
-                    Responsible for handling customer
-                    payments, transactions and daily
-                    sales records.
-                </p>
-
-            </div>
-
-        </div>
-
-
-        <!-- Staff 4: Sales Representative -->
-
-        <div class="staff-card">
-
-            <div class="staff-image">
-
-                <img
-                    >
-
-            </div>
-
-            <div class="staff-info">
-
-                <h3>SAHABI ABDULRAHMAN ADAM</h3>
-
-                <span class="staff-rank">
-                    Sales Representative
-                </span>
-
-                <p>
-                    Responsible for assisting customers,
-                    promoting products and providing
-                    excellent customer service.
-                </p>
-
-            </div>
-
-        </div>
-
-    </div>
-
-
-    <div class="staff-container">
-
-        
-
-
-       
-
-
-        <!-- Staff 4: Sales Representative -->
-
-
-         <div class="staff-card">
-
-            <div class="staff-image">
-
-                <img
-                    >
-
-            </div>
-
-            <div class="staff-info">
-
-                <h3>SAHABI MURTALA ADAM</h3>
-
-                <span class="staff-rank">
-                    Sales Representative
-                </span>
-
-                <p>
-                    Responsible for assisting customers,
-                    promoting products and providing
-                    excellent customer service.
-                </p>
-
-            </div>
-
-        </div>
-
-        <div class="staff-card">
-
-            <div class="staff-image">
-
-                <img>
-
-            </div>
-
-            <div class="staff-info">
-
-                <h3>SAHABI DAUDA ADAM</h3>
-
-                <span class="staff-rank">
-                    Sales Representative
-                </span>
-
-                <p>
-                    Responsible for assisting customers,
-                    promoting products and providing
-                    excellent customer service.
-                </p>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-
-
-        <!-- =====================================
+        <!-- ==========================================
              OUR PRODUCTS SECTION
-             TO BE DEVELOPED IN PHASE 4
-             ===================================== -->
+             ========================================== -->
 
-<!-- =====================================
-     OUR PRODUCTS SECTION
-     ===================================== -->
+        <section class="products-section" id="products">
 
-<section class="products-section" id="products">
+            <div class="section-heading">
 
-    <div class="section-heading">
+                <span>EXPLORE OUR COLLECTION</span>
 
-        <span>EXPLORE OUR COLLECTION</span>
+                <h2>Our Products</h2>
 
-        <h2>Our Products</h2>
+                <div class="heading-line"></div>
 
-        <div class="heading-line"></div>
+                <p>
 
-        <p>
-            Discover our wide range of quality provisions,
-            cosmetics, fragrances and household essentials
-            at affordable prices.
-        </p>
+                    Discover our wide range of quality provisions,
+                    cosmetics, fragrances and household essentials
+                    at affordable prices.
 
-    </div>
-
-    <!-- Product Filter Buttons -->
-
-    <div class="product-filters">
-
-        <button class="filter-btn active"
-            data-filter="all" aria-pressed="true">
-            All Products
-        </button>
-
-        <button class="filter-btn"
-            data-filter="provisions" aria-pressed="false">
-            Provisions
-        </button>
-
-        <button class="filter-btn"
-            data-filter="cosmetics" aria-pressed="false">
-            Cosmetics
-        </button>
-
-        <button class="filter-btn"
-            data-filter="household" aria-pressed="false">
-            Household
-        </button>
-
-    </div>
-
-
-    <!-- Product Cards -->
-
-    <div class="products-container">
-
-        <!-- Product 1 -->
-
-        <div class="product-card"
-            data-category="provisions">
-
-            <div class="product-image">
-
-                <img
-                    src="https://placehold.co/600x400/eaf2ee/123c32?text=Food+and+Provisions"
-                    alt="Food and provisions sample placeholder"
-                    loading="lazy">
+                </p>
 
             </div>
 
-            <div class="product-info">
 
-                <span class="product-category">
+            <!-- PHASE 12: PRODUCT SEARCH -->
+
+            <div class="product-search">
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                <input type="search"
+                    id="product-search"
+                    placeholder="Search for products..."
+                    aria-label="Search products">
+
+            </div>
+
+
+            <!-- PRODUCT CATEGORY FILTERS -->
+
+            <div class="product-filters">
+
+                <button type="button"
+                    class="filter-btn active"
+                    data-filter="all"
+                    aria-pressed="true">
+
+                    All Products
+
+                </button>
+
+                <button type="button"
+                    class="filter-btn"
+                    data-filter="provisions"
+                    aria-pressed="false">
+
                     Provisions
-                </span>
 
-                <h3>Food &amp; Provisions</h3>
+                </button>
 
-                <p>
-                    Milk, sugar, noodles, cereals and
-                    other everyday food essentials.
-                </p>
+                <button type="button"
+                    class="filter-btn"
+                    data-filter="cosmetics"
+                    aria-pressed="false">
 
-            </div>
-
-        </div>
-
-
-        <!-- Product 2 -->
-
-        <div class="product-card"
-            data-category="provisions">
-
-            <div class="product-image">
-
-                <img
-                    src="https://placehold.co/600x400/eaf2ee/123c32?text=Beverages+and+Drinks"
-                    alt="Beverages sample placeholder"
-                    loading="lazy">
-
-            </div>
-
-            <div class="product-info">
-
-                <span class="product-category">
-                    Provisions
-                </span>
-
-                <h3>Beverages &amp; Drinks</h3>
-
-                <p>
-                    Soft drinks, fruit juices, bottled
-                    water and refreshing beverages.
-                </p>
-
-            </div>
-
-        </div>
-
-
-        <!-- Product 3 -->
-
-        <div class="product-card"
-            data-category="provisions">
-
-            <div class="product-image">
-
-                <img
-                    src="https://placehold.co/600x400/eaf2ee/123c32?text=Biscuits+and+Snacks"
-                    alt="Biscuits and snacks sample placeholder"
-                    loading="lazy">
-
-            </div>
-
-            <div class="product-info">
-
-                <span class="product-category">
-                    Provisions
-                </span>
-
-                <h3>Biscuits &amp; Snacks</h3>
-
-                <p>
-                    Delicious biscuits, cookies,
-                    sweets and assorted snacks.
-                </p>
-
-            </div>
-
-        </div>
-
-
-        <!-- Product 4 -->
-
-        <div class="product-card"
-            data-category="cosmetics">
-
-            <div class="product-image">
-
-                <img
-                    src="https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?auto=format&fit=crop&w=600&q=80"
-                    alt="Sample skincare products"
-                    loading="lazy">
-
-            </div>
-
-            <div class="product-info">
-
-                <span class="product-category">
                     Cosmetics
-                </span>
 
-                <h3>Body Creams &amp; Lotions</h3>
+                </button>
 
-                <p>
-                    Quality body creams, lotions
-                    and skincare products.
-                </p>
+                <button type="button"
+                    class="filter-btn"
+                    data-filter="household"
+                    aria-pressed="false">
 
-            </div>
-
-        </div>
-
-
-        <!-- Product 5 -->
-
-        <div class="product-card"
-            data-category="cosmetics">
-
-            <div class="product-image">
-
-                <img
-                    src="https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=600&q=80"
-                    alt="Sample perfume products"
-                    loading="lazy">
-
-            </div>
-
-            <div class="product-info">
-
-                <span class="product-category">
-                    Cosmetics
-                </span>
-
-                <h3>Perfumes &amp; Body Sprays</h3>
-
-                <p>
-                    Perfumes, deodorants and
-                    long-lasting fragrances.
-                </p>
-
-            </div>
-
-        </div>
-
-
-        <!-- Product 6 -->
-
-        <div class="product-card"
-            data-category="cosmetics">
-
-            <div class="product-image">
-
-                <img
-                    src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=600&q=80"
-                    alt="Sample beauty products"
-                    loading="lazy">
-
-            </div>
-
-            <div class="product-info">
-
-                <span class="product-category">
-                    Cosmetics
-                </span>
-
-                <h3>Beauty Products</h3>
-
-                <p>
-                    Makeup, lipsticks, powders
-                    and other beauty essentials.
-                </p>
-
-            </div>
-
-        </div>
-
-
-        <!-- Product 7 -->
-
-        <div class="product-card"
-            data-category="household">
-
-            <div class="product-image">
-
-                <img
-                    src="https://placehold.co/600x400/eaf2ee/123c32?text=Soaps+and+Detergents"
-                    alt="Soaps and detergents sample placeholder"
-                    loading="lazy">
-
-            </div>
-
-            <div class="product-info">
-
-                <span class="product-category">
                     Household
-                </span>
 
-                <h3>Soaps &amp; Detergents</h3>
-
-                <p>
-                    Washing soaps, detergents
-                    and household cleaning products.
-                </p>
+                </button>
 
             </div>
 
-        </div>
 
+            <!-- PRODUCT CARDS -->
 
-        <!-- Product 8 -->
+            <div class="products-container">
 
-        <div class="product-card"
-            data-category="household">
+                <!-- PRODUCT 1 -->
 
-            <div class="product-image">
+                <div class="product-card"
+                    data-category="provisions">
 
-                <img
-                    src="https://placehold.co/600x400/eaf2ee/123c32?text=Personal+Care"
-                    alt="Personal care sample placeholder"
-                    loading="lazy">
+                    <div class="product-image">
 
-            </div>
+                        <img src="images/bread.jpeg"
+                            alt="Bread and provisions"
+                            loading="lazy">
 
-            <div class="product-info">
+                    </div>
 
-                <span class="product-category">
-                    Household
-                </span>
+                    <div class="product-info">
 
-                <h3>Personal Care Products</h3>
+                        <span class="product-category">
 
-                <p>
-                    Toothpaste, toothbrushes,
-                    bathing soaps and hygiene products.
-                </p>
+                            Provisions
 
-            </div>
+                        </span>
 
-        </div>
+                        <h3>Food & Provisions</h3>
 
-    </div>
+                        <p>
 
+                            Bread, sugar, noodles, cereals
+                            and everyday food essentials.
 
-    <!-- Product Enquiry Button -->
+                        </p>
 
-    <div class="product-enquiry">
+                    </div>
 
-        <h3>Looking for a Particular Product?</h3>
-
-        <p>
-            Contact us to enquire about product
-            availability and prices.
-        </p>
-
-        <a href="#contact" class="enquiry-btn">
-
-            <i class="fa-solid fa-phone"></i>
-
-            Contact Us
-
-        </a>
-
-    </div>
-
-</section>
-
-
-
-        <!-- =====================================
-             CONTACT US SECTION
-             TO BE DEVELOPED IN PHASE 5
-             ===================================== -->
-
-        
-<!-- =====================================
-     CONTACT US SECTION
-     ===================================== -->
-
-<section class="contact-section" id="contact">
-
-    <div class="section-heading">
-
-        <span>GET IN TOUCH</span>
-
-        <h2>Contact Us</h2>
-
-        <div class="heading-line"></div>
-
-        <p>
-            We would love to hear from you.
-            Contact us for enquiries, product availability
-            and other business information.
-        </p>
-
-    </div>
-
-    <div class="contact-container">
-
-        <!-- Contact Information -->
-
-        <div class="contact-information">
-
-            <h3>Contact Information</h3>
-
-            <p class="contact-description">
-                Feel free to visit our store or contact
-                us through any of the following channels.
-            </p>
-
-            <!-- Business Address -->
-
-            <div class="contact-item">
-
-                <div class="contact-icon">
-                    <i class="fa-solid fa-location-dot"></i>
                 </div>
 
-                <div>
-                    <h4>Store Address</h4>
-                    <p>Doma local government, Nasarawa State, along Rutu Road </p>
+
+                <!-- PRODUCT 2 -->
+
+                <div class="product-card"
+                    data-category="cosmetics">
+
+                    <div class="product-image">
+
+                        <img src="images/milk.jpeg"
+                            alt="Perfumes and fragrances"
+                            loading="lazy">
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span class="product-category">
+
+                            Cosmetics
+
+                        </span>
+
+                        <h3>Perfumes</h3>
+
+                        <p>
+
+                            Perfumes, deodorants and
+                            long-lasting fragrances.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- PRODUCT 3 -->
+
+                <div class="product-card"
+                    data-category="cosmetics">
+
+                    <div class="product-image">
+
+                        <img src="images/lotion.jpeg"
+                            alt="Body creams and lotions"
+                            loading="lazy">
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span class="product-category">
+
+                            Cosmetics
+
+                        </span>
+
+                        <h3>Body Creams & Lotions</h3>
+
+                        <p>
+
+                            Quality body creams, lotions
+                            and skincare products.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- PRODUCT 4 -->
+
+                <div class="product-card"
+                    data-category="cosmetics">
+
+                    <div class="product-image">
+
+                        <img src="images/pef.jpeg"
+                            alt="Body sprays and deodorants"
+                            loading="lazy">
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span class="product-category">
+
+                            Cosmetics
+
+                        </span>
+
+                        <h3>Body Sprays</h3>
+
+                        <p>
+
+                            Body sprays, deodorants
+                            and long-lasting fragrances.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- PRODUCT 5 -->
+
+                <div class="product-card"
+                    data-category="household">
+
+                    <div class="product-image">
+
+                        <img src="images/deterg.jpeg"
+                            alt="Soaps and detergents"
+                            loading="lazy">
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span class="product-category">
+
+                            Household
+
+                        </span>
+
+                        <h3>Soaps & Detergents</h3>
+
+                        <p>
+
+                            Washing soaps, detergents
+                            and household cleaning products.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- PRODUCT 6 -->
+
+                <div class="product-card"
+                    data-category="household">
+
+                    <div class="product-image">
+
+                        <img src="images/tooth.jpeg"
+                            alt="Personal care products"
+                            loading="lazy">
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span class="product-category">
+
+                            Household
+
+                        </span>
+
+                        <h3>Personal Care Products</h3>
+
+                        <p>
+
+                            Toothpaste, toothbrushes,
+                            bathing soaps and hygiene products.
+
+                        </p>
+
+                    </div>
+
                 </div>
 
             </div>
 
 
-            <!-- Phone Number -->
+            <!-- NO SEARCH RESULTS -->
 
-            <div class="contact-item">
+            <div class="no-products"
+                id="no-products"
+                role="status"
+                hidden>
 
-                <div class="contact-icon">
+                <i class="fa-solid fa-box-open"></i>
+
+                <h3>No Products Found</h3>
+
+                <p>
+
+                    Try another product name or select
+                    a different category.
+
+                </p>
+
+                <button type="button"
+                    class="clear-search-btn"
+                    id="clear-search">
+
+                    Clear Search
+
+                </button>
+
+            </div>
+
+
+            <!-- PRODUCT ENQUIRY -->
+
+            <div class="product-enquiry">
+
+                <h3>Looking for a Particular Product?</h3>
+
+                <p>
+
+                    Contact us to enquire about
+                    product availability and prices.
+
+                </p>
+
+                <a href="#contact" class="enquiry-btn">
+
                     <i class="fa-solid fa-phone"></i>
-                </div>
 
-                <div>
-                    <h4>Phone Number</h4>
-                    <p>+234 8108056999</p>
-                    <p>+234 9065602316</p>
-                </div>
+                    Contact Us
+
+                </a>
 
             </div>
 
-
-            <!-- Email Address -->
-
-            <div class="contact-item">
-
-                <div class="contact-icon">
-                    <i class="fa-solid fa-envelope"></i>
-                </div>
-
-                <div>
-                    <h4>Email Address</h4>
-                    <p>ridwansahabi@gmail.com</p>
-                    <p>ayforlife001@gmail.com</p>
+        </section>
 
 
-                </div>
+        <!-- ==========================================
+             PHASE 9: STORE GALLERY
+             ========================================== -->
 
-            </div>
+        <section class="gallery-section" id="gallery">
 
+            <div class="section-heading">
 
-            <!-- Opening Hours -->
+                <span>EXPLORE OUR STORE</span>
 
-            <div class="contact-item">
+                <h2>Our Store Gallery</h2>
 
-                <div class="contact-icon">
-                    <i class="fa-solid fa-clock"></i>
-                </div>
+                <div class="heading-line"></div>
 
-                <div>
-                    <h4>Opening Hours</h4>
+                <p>
 
-                    <p>Monday - Sunday: 7 AM - 10 PM</p>
+                    Take a closer look at our store,
+                    products and business environment.
 
-                </div>
+                </p>
 
             </div>
 
+            <div class="gallery-container">
 
-            <!-- WhatsApp Button -->
+                <button type="button" class="gallery-item">
+
+                    <img src="images/shop.jpeg"
+                        alt="Our Store"
+                        loading="lazy">
+
+                    <span class="gallery-overlay">
+
+                        <i class="fa-solid fa-magnifying-glass-plus"></i>
+
+                        Our Store
+
+                    </span>
+
+                </button>
+
+                <button type="button" class="gallery-item">
+
+                    <img src="images/bread.jpeg"
+                        alt="Quality Provisions"
+                        loading="lazy">
+
+                    <span class="gallery-overlay">
+
+                        <i class="fa-solid fa-magnifying-glass-plus"></i>
+
+                        Quality Provisions
+
+                    </span>
+
+                </button>
+
+                <button type="button" class="gallery-item">
+
+                    <img src="images/lotion.jpeg"
+                        alt="Cosmetics Products"
+                        loading="lazy">
+
+                    <span class="gallery-overlay">
+
+                        <i class="fa-solid fa-magnifying-glass-plus"></i>
+
+                        Cosmetics Products
+
+                    </span>
+
+                </button>
+
+                <button type="button" class="gallery-item">
+
+                    <img src="images/pef.jpeg"
+                        alt="Perfumes and Fragrances"
+                        loading="lazy">
+
+                    <span class="gallery-overlay">
+
+                        <i class="fa-solid fa-magnifying-glass-plus"></i>
+
+                        Perfumes & Fragrances
+
+                    </span>
+
+                </button>
+
+                <button type="button" class="gallery-item">
+
+                    <img src="images/deterg.jpeg"
+                        alt="Household Essentials"
+                        loading="lazy">
+
+                    <span class="gallery-overlay">
+
+                        <i class="fa-solid fa-magnifying-glass-plus"></i>
+
+                        Household Essentials
+
+                    </span>
+
+                </button>
+
+                <button type="button" class="gallery-item">
+
+                    <img src="images/tooth.jpeg"
+                        alt="Personal Care Products"
+                        loading="lazy">
+
+                    <span class="gallery-overlay">
+
+                        <i class="fa-solid fa-magnifying-glass-plus"></i>
+
+                        Personal Care Products
+
+                    </span>
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- GALLERY IMAGE PREVIEW -->
+
+        <dialog class="gallery-modal"
+            id="gallery-modal"
+            aria-label="Gallery image preview">
 
             <button type="button"
-                class="whatsapp-btn whatsapp-link">
+                class="gallery-close"
+                id="gallery-close"
+                aria-label="Close image preview">
 
-                <i class="fa-brands fa-whatsapp"></i>
-
-                Chat on WhatsApp
+                <i class="fa-solid fa-xmark"></i>
 
             </button>
 
+            <img id="gallery-preview"
+                alt="Gallery image preview">
 
-            <!-- Google Maps Link -->
+            <p id="gallery-caption"></p>
 
-            <a href="https://www.google.com/maps"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="location-btn">
-
-                <i class="fa-solid fa-map-location-dot"></i>
-
-                Find Our Location
-
-            </a>
-
-        </div>
+        </dialog>
 
 
-        <!-- Customer Enquiry Form -->
+        <!-- ==========================================
+             PHASE 10: CUSTOMER TESTIMONIALS
+             ========================================== -->
 
-        <div class="contact-form-container">
+        <section class="testimonials-section"
+            id="testimonials">
 
-            <h3>Send Us a Message</h3>
+            <div class="section-heading">
 
-            <p>
-                Complete the form below to send
-                your enquiry through WhatsApp.
-            </p>
+                <span>CUSTOMER EXPERIENCE</span>
 
-            <form id="contact-form">
+                <h2>Customer Testimonials</h2>
 
-                <!-- Full Name -->
+                <div class="heading-line"></div>
 
-                <div class="form-group">
+                <p>
 
-                    <label for="full-name">
-                        Full Name
-                    </label>
+                    Your feedback helps us improve
+                    our products and services.
 
-                    <input
-                        type="text"
-                        id="full-name"
-                        placeholder="Enter your full name"
-                        required>
+                </p>
+
+            </div>
+
+            <div class="testimonials-container">
+
+                <!-- ADD VERIFIED CUSTOMER REVIEWS HERE -->
+
+                <div class="testimonial-card">
+
+                    <i class="fa-solid fa-comments testimonial-icon"></i>
+
+                    <h3>Share Your Experience</h3>
+
+                    <p>
+
+                        Have you purchased products from our store?
+                        We would love to hear about your experience.
+                        Your feedback is important to us.
+
+                    </p>
+
+                    <button type="button"
+                        class="review-btn"
+                        id="review-btn">
+
+                        <i class="fa-brands fa-whatsapp"></i>
+
+                        Submit Your Review
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==========================================
+             PHASE 11: SPECIAL OFFERS AND ANNOUNCEMENTS
+             ========================================== -->
+
+        <section class="offers-section" id="offers">
+
+            <div class="section-heading">
+
+                <span>BUSINESS UPDATES</span>
+
+                <h2>Special Offers & Announcements</h2>
+
+                <div class="heading-line"></div>
+
+                <p>
+
+                    Stay informed about our products,
+                    wholesale services and business updates.
+
+                </p>
+
+            </div>
+
+            <div class="offers-container">
+
+                <!-- WHOLESALE ENQUIRIES -->
+
+                <div class="offer-card">
+
+                    <div class="offer-icon">
+
+                        <i class="fa-solid fa-boxes-stacked"></i>
+
+                    </div>
+
+                    <h3>Wholesale Enquiries</h3>
+
+                    <p>
+
+                        Contact us for bulk purchases,
+                        current prices and product availability.
+
+                    </p>
+
+                    <button type="button"
+                        class="offer-btn"
+                        data-enquiry="Wholesale Purchase">
+
+                        Enquire Now
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </button>
 
                 </div>
 
 
-                <!-- Phone Number -->
+                <!-- PRODUCT UPDATES -->
 
-                <div class="form-group">
+                <div class="offer-card">
 
-                    <label for="phone-number">
-                        Phone Number
-                    </label>
+                    <div class="offer-icon">
 
-                    <input
-                        type="tel"
-                        id="phone-number"
-                        placeholder="Enter your phone number"
-                        required>
+                        <i class="fa-solid fa-bag-shopping"></i>
 
-                </div>
+                    </div>
 
+                    <h3>Product Updates</h3>
 
-                <!-- Subject -->
+                    <p>
 
-                <div class="form-group">
+                        Contact our team to discover the latest
+                        products available in our store.
 
-                    <label for="subject">
-                        Subject
-                    </label>
+                    </p>
 
-                    <select id="subject" required>
+                    <button type="button"
+                        class="offer-btn"
+                        data-enquiry="Product Availability">
 
-                        <option value="">
-                            Select a subject
-                        </option>
+                        Enquire Now
 
-                        <option value="Product Enquiry">
-                            Product Enquiry
-                        </option>
+                        <i class="fa-solid fa-arrow-right"></i>
 
-                        <option value="Price Enquiry">
-                            Price Enquiry
-                        </option>
-
-                        <option value="Wholesale Purchase">
-                            Wholesale Purchase
-                        </option>
-
-                        <option value="Customer Feedback">
-                            Customer Feedback
-                        </option>
-
-                        <option value="Other Enquiry">
-                            Other Enquiry
-                        </option>
-
-                    </select>
+                    </button>
 
                 </div>
 
 
-                <!-- Customer Message -->
+                <!-- PRICE ENQUIRIES -->
 
-                <div class="form-group">
+                <div class="offer-card">
 
-                    <label for="message">
-                        Your Message
-                    </label>
+                    <div class="offer-icon">
 
-                    <textarea
-                        id="message"
-                        rows="5"
-                        placeholder="Write your message here..."
-                        required></textarea>
+                        <i class="fa-solid fa-tags"></i>
+
+                    </div>
+
+                    <h3>Price Enquiries</h3>
+
+                    <p>
+
+                        Get information about current retail
+                        and wholesale product prices.
+
+                    </p>
+
+                    <button type="button"
+                        class="offer-btn"
+                        data-enquiry="Price Enquiry">
+
+                        Enquire Now
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==========================================
+             PHASE 13: FREQUENTLY ASKED QUESTIONS
+             ========================================== -->
+
+        <section class="faq-section" id="faq">
+
+            <div class="section-heading">
+
+                <span>NEED MORE INFORMATION?</span>
+
+                <h2>Frequently Asked Questions</h2>
+
+                <div class="heading-line"></div>
+
+                <p>
+
+                    Find answers to common questions
+                    about our store and services.
+
+                </p>
+
+            </div>
+
+            <div class="faq-container">
+
+                <details class="faq-item">
+
+                    <summary>
+
+                        Where is your store located?
+
+                    </summary>
+
+                    <p>
+
+                        Our store is located along Rutu Road,
+                        Doma Local Government, Nasarawa State,
+                        Nigeria.
+
+                    </p>
+
+                </details>
+
+                <details class="faq-item">
+
+                    <summary>
+
+                        What are your opening hours?
+
+                    </summary>
+
+                    <p>
+
+                        We operate from Monday to Sunday,
+                        between 7:00 AM and 10:00 PM.
+
+                    </p>
+
+                </details>
+
+                <details class="faq-item">
+
+                    <summary>
+
+                        Do you sell wholesale products?
+
+                    </summary>
+
+                    <p>
+
+                        Yes. We offer retail and wholesale services.
+                        Contact us for bulk purchase enquiries
+                        and current prices.
+
+                    </p>
+
+                </details>
+
+                <details class="faq-item">
+
+                    <summary>
+
+                        What types of products do you sell?
+
+                    </summary>
+
+                    <p>
+
+                        We sell provisions, cosmetics, perfumes,
+                        body creams, detergents, soaps and
+                        personal care products.
+
+                    </p>
+
+                </details>
+
+                <details class="faq-item">
+
+                    <summary>
+
+                        Can I contact you through WhatsApp?
+
+                    </summary>
+
+                    <p>
+
+                        Yes. You can contact us through
+                        08108056999 or 09065602316.
+
+                    </p>
+
+                </details>
+
+                <details class="faq-item">
+
+                    <summary>
+
+                        How can I check product availability?
+
+                    </summary>
+
+                    <p>
+
+                        You can contact our staff through WhatsApp,
+                        SMS or a phone call to confirm
+                        product availability.
+
+                    </p>
+
+                </details>
+
+                <details class="faq-item">
+
+                    <summary>
+
+                        What payment methods do you accept?
+
+                    </summary>
+
+                    <p>
+
+                        Please contact our staff to confirm
+                        the available payment methods.
+
+                    </p>
+
+                </details>
+
+                <details class="faq-item">
+
+                    <summary>
+
+                        Do you offer delivery services?
+
+                    </summary>
+
+                    <p>
+
+                        Please contact our team to confirm
+                        available delivery arrangements.
+
+                    </p>
+
+                </details>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==========================================
+             CONTACT US SECTION
+             ========================================== -->
+
+        <section class="contact-section" id="contact">
+
+            <div class="section-heading">
+
+                <span>GET IN TOUCH</span>
+
+                <h2>Contact Us</h2>
+
+                <div class="heading-line"></div>
+
+                <p>
+
+                    Contact us for enquiries, product availability
+                    and other business information.
+
+                </p>
+
+            </div>
+
+            <div class="contact-container">
+
+                <!-- CONTACT INFORMATION -->
+
+                <div class="contact-information">
+
+                    <h3>Contact Information</h3>
+
+                    <p class="contact-description">
+
+                        Feel free to visit our store or contact us
+                        through any of the following channels.
+
+                    </p>
+
+
+                    <!-- BUSINESS ADDRESS -->
+
+                    <div class="contact-item">
+
+                        <div class="contact-icon">
+
+                            <i class="fa-solid fa-location-dot"></i>
+
+                        </div>
+
+                        <div>
+
+                            <h4>Store Address</h4>
+
+                            <p>
+
+                                Along Rutu Road, Doma Local Government,
+                                Nasarawa State, Nigeria.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- PHONE NUMBERS -->
+
+                    <div class="contact-item">
+
+                        <div class="contact-icon">
+
+                            <i class="fa-solid fa-phone"></i>
+
+                        </div>
+
+                        <div>
+
+                            <h4>Phone Numbers</h4>
+
+                            <p>
+
+                                <a href="tel:+2348108056999">
+
+                                    +234 8108056999
+
+                                </a>
+
+                            </p>
+
+                            <p>
+
+                                <a href="tel:+2349065602316">
+
+                                    +234 9065602316
+
+                                </a>
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- EMAIL ADDRESSES -->
+
+                    <div class="contact-item">
+
+                        <div class="contact-icon">
+
+                            <i class="fa-solid fa-envelope"></i>
+
+                        </div>
+
+                        <div>
+
+                            <h4>Email Addresses</h4>
+
+                            <p>
+
+                                <a href="mailto:ridwansahabi@gmail.com">
+
+                                    ridwansahabi@gmail.com
+
+                                </a>
+
+                            </p>
+
+                            <p>
+
+                                <a href="mailto:ayforlife001@gmail.com">
+
+                                    ayforlife001@gmail.com
+
+                                </a>
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- OPENING HOURS -->
+
+                    <div class="contact-item">
+
+                        <div class="contact-icon">
+
+                            <i class="fa-solid fa-clock"></i>
+
+                        </div>
+
+                        <div>
+
+                            <h4>Opening Hours</h4>
+
+                            <p>Monday - Sunday</p>
+
+                            <p>7:00 AM - 10:00 PM</p>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- PHASE 14: LIVE BUSINESS STATUS -->
+
+                    <div class="business-status"
+                        id="business-status">
+
+                        <span class="status-dot"
+                            id="status-dot">
+                        </span>
+
+                        <span id="status-text">
+
+                            Checking opening hours...
+
+                        </span>
+
+                    </div>
+
+                    <p class="business-time"
+                        id="business-time">
+                    </p>
+
+
+                    <!-- FIRST WHATSAPP NUMBER -->
+
+                    <button type="button"
+                        class="whatsapp-btn whatsapp-link"
+                        data-phone="2348108056999">
+
+                        <i class="fa-brands fa-whatsapp"></i>
+
+                        WhatsApp (08108056999)
+
+                    </button>
+
+
+                    <!-- SECOND WHATSAPP NUMBER -->
+
+                    <button type="button"
+                        class="whatsapp-btn whatsapp-link"
+                        data-phone="2349065602316">
+
+                        <i class="fa-brands fa-whatsapp"></i>
+
+                        WhatsApp (09065602316)
+
+                    </button>
+
+
+                    <!-- FIRST SMS NUMBER -->
+
+                    <a href="sms:+2348108056999"
+                        class="sms-btn">
+
+                        <i class="fa-solid fa-comment-sms"></i>
+
+                        Send SMS (08108056999)
+
+                    </a>
+
+
+                    <!-- SECOND SMS NUMBER -->
+
+                    <a href="sms:+2349065602316"
+                        class="sms-btn">
+
+                        <i class="fa-solid fa-comment-sms"></i>
+
+                        Send SMS (09065602316)
+
+                    </a>
+
+
+                    <!-- GOOGLE MAPS BUTTON -->
+
+                    <a href="https://www.google.com/maps/search/?api=1&amp;query=Rutu+Road+Doma+Nasarawa+Nigeria"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="location-btn">
+
+                        <i class="fa-solid fa-map-location-dot"></i>
+
+                        Find Our Location
+
+                    </a>
 
                 </div>
 
 
-                <!-- Submit Button -->
+                <!-- CUSTOMER ENQUIRY FORM -->
 
-                <button type="submit"
-                    class="send-message-btn">
+                <div class="contact-form-container">
 
-                    Send Message
+                    <h3>Send Us a Message</h3>
 
-                    <i class="fa-solid fa-paper-plane"></i>
+                    <p>
 
-                </button>
+                        Complete the form below to send
+                        your enquiry through WhatsApp.
 
-            </form>
+                    </p>
 
-        </div>
+                    <form id="contact-form">
 
-    </div>
+                        <!-- FULL NAME -->
 
-</section>
+                        <div class="form-group">
+
+                            <label for="full-name">
+
+                                Full Name
+
+                            </label>
+
+                            <input type="text"
+                                id="full-name"
+                                placeholder="Enter your full name"
+                                autocomplete="name"
+                                required>
+
+                        </div>
 
 
-<!-- =====================================
-     FLOATING WHATSAPP BUTTON
-     ===================================== -->
+                        <!-- PHONE NUMBER -->
 
-<button type="button"
-    class="floating-whatsapp whatsapp-link"
-    aria-label="Chat with us on WhatsApp"
-    title="Chat with us on WhatsApp">
+                        <div class="form-group">
 
-    <i class="fa-brands fa-whatsapp"></i>
+                            <label for="phone-number">
 
-</button>
+                                Phone Number
+
+                            </label>
+
+                            <input type="tel"
+                                id="phone-number"
+                                placeholder="Enter your phone number"
+                                autocomplete="tel"
+                                required>
+
+                        </div>
 
 
-    </main>
+                        <!-- MESSAGE SUBJECT -->
 
-<!-- =====================================
-     FOOTER SECTION
-     ===================================== -->
+                        <div class="form-group">
 
-<footer class="footer">
+                            <label for="subject">
 
-    <div class="footer-container">
+                                Subject
 
-        <!-- Business Information -->
+                            </label>
 
-        <div class="footer-column">
+                            <select id="subject" required>
 
-            <a href="#home" class="footer-logo">
+                                <option value="">
 
-                <i class="fa-solid fa-bag-shopping"></i>
+                                    Select a subject
 
-                <div>
+                                </option>
 
-                    <h2>AY SAHABEE</h2>
+                                <option value="Product Enquiry">
 
-                    <span>Provision & Cosmetics Store</span>
+                                    Product Enquiry
+
+                                </option>
+
+                                <option value="Price Enquiry">
+
+                                    Price Enquiry
+
+                                </option>
+
+                                <option value="Wholesale Purchase">
+
+                                    Wholesale Purchase
+
+                                </option>
+
+                                <option value="Customer Feedback">
+
+                                    Customer Feedback
+
+                                </option>
+
+                                <option value="Other Enquiry">
+
+                                    Other Enquiry
+
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+                        <!-- SELECT MESSAGE RECIPIENT -->
+
+                        <div class="form-group">
+
+                            <label for="recipient">
+
+                                Send Enquiry To
+
+                            </label>
+
+                            <select id="recipient" required>
+
+                                <option value="2348108056999">
+
+                                    08108056999
+
+                                </option>
+
+                                <option value="2349065602316">
+
+                                    09065602316
+
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+                        <!-- CUSTOMER MESSAGE -->
+
+                        <div class="form-group">
+
+                            <label for="message">
+
+                                Your Message
+
+                            </label>
+
+                            <textarea id="message"
+                                rows="5"
+                                placeholder="Write your message here..."
+                                required></textarea>
+
+                        </div>
+
+
+                        <!-- CUSTOMER PRIVACY NOTICE -->
+
+                        <p class="privacy-notice">
+
+                            <i class="fa-solid fa-shield-halved"></i>
+
+                            Your information is used to respond to
+                            your enquiry. Your message is transferred
+                            to WhatsApp when you submit this form.
+                            This website does not store your form
+                            information in a database.
+
+                        </p>
+
+
+                        <!-- SUBMIT BUTTON -->
+
+                        <button type="submit"
+                            class="send-message-btn">
+
+                            Send via WhatsApp
+
+                            <i class="fa-brands fa-whatsapp"></i>
+
+                        </button>
+
+                    </form>
 
                 </div>
 
-            </a>
+            </div>
 
-            <p class="footer-description">
+        </section>
 
-                Your trusted destination for quality
-                provisions, cosmetics, personal care
-                products and everyday essentials
-                at affordable prices.
 
-            </p>
+        <!-- ==========================================
+             PHASE 14: GOOGLE MAPS LOCATION
+             ========================================== -->
 
-            <!-- Social Media Links -->
+        <section class="map-section" id="location">
 
-            <div class="social-links">
+            <div class="section-heading">
 
-                <a href="https://www.facebook.com/"
+                <span>VISIT OUR STORE</span>
+
+                <h2>Our Location</h2>
+
+                <div class="heading-line"></div>
+
+                <p>
+
+                    Along Rutu Road, Doma Local Government,
+                    Nasarawa State, Nigeria.
+
+                </p>
+
+            </div>
+
+            <div class="map-container">
+
+                <iframe
+                    src="https://maps.google.com/maps?q=Rutu%20Road%20Doma%20Nasarawa%20Nigeria&amp;z=15&amp;output=embed"
+                    title="AY SAHABEE Store Area Map"
+                    width="100%"
+                    height="400"
+                    style="border: 0;"
+                    loading="lazy"
+                    allowfullscreen
+                    referrerpolicy="no-referrer-when-downgrade">
+
+                </iframe>
+
+            </div>
+
+            <div class="map-actions">
+
+                <a href="https://www.google.com/maps/search/?api=1&amp;query=Rutu+Road+Doma+Nasarawa+Nigeria"
                     target="_blank"
                     rel="noopener noreferrer"
-                    aria-label="Facebook">
+                    class="directions-btn">
 
-                    <i class="fa-brands fa-facebook-f"></i>
+                    <i class="fa-solid fa-location-arrow"></i>
 
-                </a>
-
-                <a href="https://www.instagram.com/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="Instagram">
-
-                    <i class="fa-brands fa-instagram"></i>
-
-                </a>
-
-                <button type="button"
-                    class="whatsapp-link"
-                    aria-label="WhatsApp">
-
-                    <i class="fa-brands fa-whatsapp"></i>
-
-                </button>
-
-                <a href="https://www.tiktok.com/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="TikTok">
-
-                    <i class="fa-brands fa-tiktok"></i>
+                    Find Our Area on Google Maps
 
                 </a>
 
             </div>
 
-        </div>
+        </section>
 
 
-        <!-- Quick Navigation Links -->
+        <!-- ==========================================
+             PHASE 15: SOCIAL MEDIA SHARING
+             ========================================== -->
 
-        <div class="footer-column">
+        <section class="share-section" id="share">
 
-            <h3>Quick Links</h3>
+            <div class="share-content">
 
-            <ul class="footer-links">
+                <h2>Share Our Business</h2>
 
-                <li>
-                    <a href="#home">
-                        <i class="fa-solid fa-angle-right"></i>
-                        Home
-                    </a>
-                </li>
+                <p>
 
-                <li>
-                    <a href="#about">
-                        <i class="fa-solid fa-angle-right"></i>
-                        About Us
-                    </a>
-                </li>
+                    Help your friends and family discover
+                    AY SAHABEE Provision & Cosmetics Store.
 
-                <li>
-                    <a href="#services">
-                        <i class="fa-solid fa-angle-right"></i>
-                        Our Services
-                    </a>
-                </li>
+                </p>
 
-                <li>
-                    <a href="#staff">
-                        <i class="fa-solid fa-angle-right"></i>
-                        Our Staff
-                    </a>
-                </li>
+                <div class="share-buttons">
 
-                <li>
-                    <a href="#products">
-                        <i class="fa-solid fa-angle-right"></i>
-                        Our Products
-                    </a>
-                </li>
+                    <button type="button"
+                        class="share-btn share-whatsapp"
+                        id="share-whatsapp">
 
-                <li>
-                    <a href="#contact">
-                        <i class="fa-solid fa-angle-right"></i>
-                        Contact Us
-                    </a>
-                </li>
+                        <i class="fa-brands fa-whatsapp"></i>
 
-            </ul>
+                        WhatsApp
 
-        </div>
+                    </button>
 
+                    <button type="button"
+                        class="share-btn share-facebook"
+                        id="share-facebook">
 
-        <!-- Product Categories -->
+                        <i class="fa-brands fa-facebook-f"></i>
 
-        <div class="footer-column">
+                        Facebook
 
-            <h3>Our Products</h3>
+                    </button>
 
-            <ul class="footer-links">
+                    <button type="button"
+                        class="share-btn share-copy"
+                        id="share-copy">
 
-                <li>
-                    <a href="#products">
-                        <i class="fa-solid fa-angle-right"></i>
-                        Provisions
-                    </a>
-                </li>
+                        <i class="fa-solid fa-link"></i>
 
-                <li>
-                    <a href="#products">
-                        <i class="fa-solid fa-angle-right"></i>
-                        Cosmetics
-                    </a>
-                </li>
+                        Copy Link
 
-                <li>
-                    <a href="#products">
-                        <i class="fa-solid fa-angle-right"></i>
-                        Perfumes & Fragrances
-                    </a>
-                </li>
+                    </button>
 
-                <li>
-                    <a href="#products">
-                        <i class="fa-solid fa-angle-right"></i>
-                        Household Essentials
-                    </a>
-                </li>
+                    <button type="button"
+                        class="share-btn share-native"
+                        id="share-native">
 
-                <li>
-                    <a href="#products">
-                        <i class="fa-solid fa-angle-right"></i>
-                        Personal Care Products
-                    </a>
-                </li>
+                        <i class="fa-solid fa-share-nodes"></i>
 
-                <li>
-                    <a href="#products">
-                        <i class="fa-solid fa-angle-right"></i>
-                        Beverages & Drinks
-                    </a>
-                </li>
+                        Share
 
-            </ul>
-
-        </div>
-
-
-        <!-- Contact Information -->
-
-        <div class="footer-column">
-
-            <h3>Contact Information</h3>
-
-            <div class="footer-contact">
-
-                <div class="footer-contact-item">
-
-                    <i class="fa-solid fa-location-dot"></i>
-
-                    <p>Your Business Address, Nigeria</p>
+                    </button>
 
                 </div>
 
-                <div class="footer-contact-item">
+                <p id="share-message" role="status"></p>
 
-                    <i class="fa-solid fa-phone"></i>
+            </div>
 
-                    <p>+234 XXX XXX XXXX</p>
+        </section>
 
-                </div>
+    </main>
 
-                <div class="footer-contact-item">
 
-                    <i class="fa-solid fa-envelope"></i>
+    <!-- ==========================================
+         FLOATING WHATSAPP BUTTON
+         ========================================== -->
 
-                    <p>Your Business Email</p>
+    <button type="button"
+        class="floating-whatsapp whatsapp-link"
+        data-phone="2348108056999"
+        aria-label="Chat with us on WhatsApp"
+        title="Chat with us on WhatsApp">
 
-                </div>
+        <i class="fa-brands fa-whatsapp"></i>
 
-                <div class="footer-contact-item">
+    </button>
 
-                    <i class="fa-solid fa-clock"></i>
+
+    <!-- ==========================================
+         FOOTER SECTION
+         ========================================== -->
+
+    <footer class="footer">
+
+        <div class="footer-container">
+
+            <!-- BUSINESS INFORMATION -->
+
+            <div class="footer-column">
+
+                <a href="#home" class="footer-logo">
+
+                    <i class="fa-solid fa-bag-shopping"></i>
 
                     <div>
 
-                        <p>Monday - Saturday</p>
+                        <h2>AY SAHABEE</h2>
 
-                        <p>8:00 AM - 9:00 PM</p>
+                        <span>Provision & Cosmetics Store</span>
+
+                    </div>
+
+                </a>
+
+                <p class="footer-description">
+
+                    Your trusted destination for quality provisions,
+                    cosmetics, personal care products and everyday
+                    essentials at affordable prices.
+
+                </p>
+
+
+                <!-- SOCIAL MEDIA LINKS -->
+
+                <div class="social-links">
+
+                    <button type="button"
+                        class="whatsapp-link"
+                        data-phone="2348108056999"
+                        aria-label="WhatsApp">
+
+                        <i class="fa-brands fa-whatsapp"></i>
+
+                    </button>
+
+                    <a href="mailto:ayforlife001@gmail.com"
+                        aria-label="Email">
+
+                        <i class="fa-solid fa-envelope"></i>
+
+                    </a>
+
+                    <a href="tel:+2348108056999"
+                        aria-label="Call us">
+
+                        <i class="fa-solid fa-phone"></i>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- QUICK LINKS -->
+
+            <div class="footer-column">
+
+                <h3>Quick Links</h3>
+
+                <ul class="footer-links">
+
+                    <li>
+
+                        <a href="#home">
+
+                            <i class="fa-solid fa-angle-right"></i>
+
+                            Home
+
+                        </a>
+
+                    </li>
+
+                    <li>
+
+                        <a href="#about">
+
+                            <i class="fa-solid fa-angle-right"></i>
+
+                            About Us
+
+                        </a>
+
+                    </li>
+
+                    <li>
+
+                        <a href="#services">
+
+                            <i class="fa-solid fa-angle-right"></i>
+
+                            Our Services
+
+                        </a>
+
+                    </li>
+
+                    <li>
+
+                        <a href="#staff">
+
+                            <i class="fa-solid fa-angle-right"></i>
+
+                            Our Staff
+
+                        </a>
+
+                    </li>
+
+                    <li>
+
+                        <a href="#products">
+
+                            <i class="fa-solid fa-angle-right"></i>
+
+                            Our Products
+
+                        </a>
+
+                    </li>
+
+                    <li>
+
+                        <a href="#gallery">
+
+                            <i class="fa-solid fa-angle-right"></i>
+
+                            Store Gallery
+
+                        </a>
+
+                    </li>
+
+                    <li>
+
+                        <a href="#testimonials">
+
+                            <i class="fa-solid fa-angle-right"></i>
+
+                            Customer Testimonials
+
+                        </a>
+
+                    </li>
+
+                    <li>
+
+                        <a href="#offers">
+
+                            <i class="fa-solid fa-angle-right"></i>
+
+                            Special Offers
+
+                        </a>
+
+                    </li>
+
+                    <li>
+
+                        <a href="#faq">
+
+                            <i class="fa-solid fa-angle-right"></i>
+
+                            FAQ
+
+                        </a>
+
+                    </li>
+
+                    <li>
+
+                        <a href="#contact">
+
+                            <i class="fa-solid fa-angle-right"></i>
+
+                            Contact Us
+
+                        </a>
+
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+            <!-- PRODUCT LINKS -->
+
+            <div class="footer-column">
+
+                <h3>Our Products</h3>
+
+                <ul class="footer-links">
+
+                    <li>
+
+                        <a href="#products">
+
+                            <i class="fa-solid fa-angle-right"></i>
+
+                            Provisions
+
+                        </a>
+
+                    </li>
+
+                    <li>
+
+                        <a href="#products">
+
+                            <i class="fa-solid fa-angle-right"></i>
+
+                            Cosmetics
+
+                        </a>
+
+                    </li>
+
+                    <li>
+
+                        <a href="#products">
+
+                            <i class="fa-solid fa-angle-right"></i>
+
+                            Perfumes & Fragrances
+
+                        </a>
+
+                    </li>
+
+                    <li>
+
+                        <a href="#products">
+
+                            <i class="fa-solid fa-angle-right"></i>
+
+                            Household Essentials
+
+                        </a>
+
+                    </li>
+
+                    <li>
+
+                        <a href="#products">
+
+                            <i class="fa-solid fa-angle-right"></i>
+
+                            Personal Care Products
+
+                        </a>
+
+                    </li>
+
+                    <li>
+
+                        <a href="#products">
+
+                            <i class="fa-solid fa-angle-right"></i>
+
+                            Beverages & Drinks
+
+                        </a>
+
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+            <!-- FOOTER CONTACT INFORMATION -->
+
+            <div class="footer-column">
+
+                <h3>Contact Information</h3>
+
+                <div class="footer-contact">
+
+                    <div class="footer-contact-item">
+
+                        <i class="fa-solid fa-location-dot"></i>
+
+                        <p>
+
+                            Along Rutu Road, Doma Local Government,
+                            Nasarawa State, Nigeria.
+
+                        </p>
+
+                    </div>
+
+                    <div class="footer-contact-item">
+
+                        <i class="fa-solid fa-phone"></i>
+
+                        <div>
+
+                            <p>
+
+                                <a href="tel:+2348108056999">
+
+                                    +234 8108056999
+
+                                </a>
+
+                            </p>
+
+                            <p>
+
+                                <a href="tel:+2349065602316">
+
+                                    +234 9065602316
+
+                                </a>
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="footer-contact-item">
+
+                        <i class="fa-solid fa-envelope"></i>
+
+                        <div>
+
+                            <p>
+
+                                <a href="mailto:ridwansahabi@gmail.com">
+
+                                    ridwansahabi@gmail.com
+
+                                </a>
+
+                            </p>
+
+                            <p>
+
+                                <a href="mailto:ayforlife001@gmail.com">
+
+                                    ayforlife001@gmail.com
+
+                                </a>
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="footer-contact-item">
+
+                        <i class="fa-solid fa-clock"></i>
+
+                        <div>
+
+                            <p>Monday - Sunday</p>
+
+                            <p>7:00 AM - 10:00 PM</p>
+
+                        </div>
 
                     </div>
 
@@ -1609,51 +2733,52 @@
 
         </div>
 
-    </div>
+
+        <!-- COPYRIGHT -->
+
+        <div class="footer-bottom">
+
+            <p>
+
+                &copy; <span id="current-year">2026</span>
+
+                AY SAHABEE Provision & Cosmetics Store.
+
+                All Rights Reserved.
+
+            </p>
+
+            <p class="developer-credit">
+
+                Designed & Developed by
+
+                <span>AY SAHABEE</span>
+
+            </p>
+
+        </div>
+
+    </footer>
 
 
-    <!-- Footer Copyright -->
+    <!-- ==========================================
+         BACK TO TOP BUTTON
+         ========================================== -->
 
-    <div class="footer-bottom">
+    <button type="button"
+        class="back-to-top"
+        id="back-to-top"
+        aria-label="Back to top"
+        title="Back to top">
 
-        <p>
+        <i class="fa-solid fa-arrow-up"></i>
 
-            &copy; <span id="current-year">2026</span>
-            AY SAHABEE Provision & Cosmetics Store.
-            All Rights Reserved.
-
-        </p>
-
-        <p class="developer-credit">
-
-            Designed & Developed by
-
-            <span>AY SAHABEE</span>
-
-        </p>
-
-    </div>
-
-</footer>
+    </button>
 
 
-<!-- =====================================
-     BACK TO TOP BUTTON
-     ===================================== -->
-
-<button type="button"
-    id="back-to-top"
-    class="back-to-top"
-    aria-label="Back to top"
-    title="Back to top">
-
-    <i class="fa-solid fa-arrow-up"></i>
-
-</button>
-
-
-
-    <!-- JavaScript File -->
+    <!-- ==========================================
+         JAVASCRIPT FILE
+         ========================================== -->
 
     <script src="script.js"></script>
 
